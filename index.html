@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بحث علمي: الذكاء الاصطناعي وتطبيقاته</title>
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="style.css">
+    <!-- استدعاء خط عربي احترافي من Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- الهيدر الرئيسي -->
+    <header class="main-header">
+        <div class="container">
+            <h1>الذكاء الاصطناعي (Artificial Intelligence)</h1>
+            <p class="subtitle">دراسة بحثية حول المفهوم، الأنواع، والتطبيقات المستقبلية</p>
+
+            <!-- بيانات الطالبة -->
+            <p class="student-info">
+                <strong>إعداد الطالبة:</strong> بسملة جمال وهبه محمد سالم &nbsp;|&nbsp; <strong>الرقم الجامعي:</strong> 2502485
+            </p>
+            
+            <!-- أزرار التفاعل (JavaScript) -->
+            <div class="interactive-controls">
+                <button id="welcomeBtn" class="btn primary-btn">اضغط للترحيب 👋</button>
+                <button id="themeBtn" class="btn secondary-btn">تبديل الوضع الليلي 🌙</button>
+            </div>
+
+            <!-- مكان ظهور رسالة الترحيب -->
+            <div id="welcomeMessage" class="welcome-box hidden"></div>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي للبحث -->
+    <main class="container">
+        
+        <!-- القسم الأول: المقدمة -->
+        <section class="card">
+            <h2>1. مقدمة عن الذكاء الاصطناعي</h2>
+            <p>
+                يُعد <strong>الذكاء الاصطناعي (AI)</strong> أحد أهم فروع علوم الحاسب الحديثة، ويهدف إلى تصميم وتطوير أنظمة وبرمجيات قادرة على محاكاة القدرات الذهنية البشرية؛ مثل التعلم، الاستنتاج، حل المشكلات، وفهم اللغة الطبيعية.
+            </p>
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="صورة تعبيرية عن الذكاء الاصطناعي" class="research-img">
+        </section>
+
+        <!-- القسم الثاني: أنواع الذكاء الاصطناعي (جدول منسق) -->
+        <section class="card">
+            <h2>2. تصنيفات الذكاء الاصطناعي</h2>
+            <p>ينقسم الذكاء الاصطناعي من حيث القدرة إلى ثلاثة مستويات رئيسية يوضحها الجدول التالي:</p>
+            
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>النوع</th>
+                            <th>الوصف والمفهوم</th>
+                            <th>الحالة الحالية</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>الذكاء الاصطناعي الضيق (ANI)</strong></td>
+                            <td>مصمم لأداء مهمة محددة بكفاءة عالية مثل الترجمة أو التعرف على الوجوه.</td>
+                            <td>موجود ومستخدم بكثرة حالياً</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الذكاء الاصطناعي العام (AGI)</strong></td>
+                            <td>يمتلك قدرة عقلية تعادل ذكاء الإنسان في جميع المجالات.</td>
+                            <td>قيد البحث والتطوير</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الذكاء الاصطناعي الفائق (ASI)</strong></td>
+                            <td>يتفوق على الذكاء البشري في الإبداع والمهارات الاجتماعية والعلمية.</td>
+                            <td>افتراضي (مستقبلي)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- القسم الثالث: أبرز التطبيقات -->
+        <section class="card">
+            <h2>3. أبرز تطبيقات الذكاء الاصطناعي في حياتنا</h2>
+            <ul class="styled-list">
+                <li><strong>الرعاية الصحية:</strong> المساعدة في تشخيص الأمراض مبكراً وتحليل الأشعة الطبية بدقة.</li>
+                <li><strong>التعليم:</strong> توفير أنظمة تعلم ذكية تتكيف مع مستوى كل طالب.</li>
+                <li><strong>النقل والمواصلات:</strong> تطوير السيارات ذاتية القيادة وأنظمة إدارة المرور الذكية.</li>
+                <li><strong>معالجة اللغات الطبيعية (NLP):</strong> المساعدات الصوتية ونماذج المحادثة الذكية.</li>
+            </ul>
+        </section>
+
+        <!-- القسم الرابع: المراجع (قابل للإظهار والإخفاء - بونص JS) -->
+        <section class="card">
+            <div class="section-header-flex">
+                <h2>4. المراجع والمصادر العلمية</h2>
+                <button id="toggleRefsBtn" class="btn small-btn">إخفاء المراجع</button>
+            </div>
+            <div id="referencesContent">
+                <ol class="styled-list">
+                    <li>Russell, S., & Norvig, P. (2020). <em>Artificial Intelligence: A Modern Approach</em>.</li>
+                    <li>منظمة اليونسكو (UNESCO) - توصيات أخلاقيات الذكاء الاصطناعي.</li>
+                    <li>مجلة MIT Technology Review - أبحاث التعلم العميق والشبكات العصبية.</li>
+                </ol>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="main-footer">
+        <p>إعداد: بسملة جمال وهبه محمد سالم (2502485) — التكليف النهائي (Final Task) &copy; 2026</p>
+    </footer>
+
+    <!-- ربط ملف الجافاسكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>
